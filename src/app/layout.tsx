@@ -90,7 +90,7 @@ export default function RootLayout({
         </main>
 
         {/* Footer */}
-        <footer className="bg-[#000] text-gray-300 mt-10">
+        <footer className="bg-[#000] text-gray-300 mt-0">
           <div className="max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <Image

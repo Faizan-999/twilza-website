@@ -1,10 +1,10 @@
+import ContactSection from '@/components/ContactSection'
 import React from 'react'
 
 function Contact() {
   return (
     <div>
-      Contact use content here.
-      my first changes
+      <ContactSection />
     </div>
   )
 }
