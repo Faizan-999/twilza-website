@@ -16,9 +16,9 @@ export default function AboutUsSection() {
         <Image
           src="/images/About-Us.jpg" // <-- Replace with your local image path
           alt="Shoes Collection"
-          width={800}
-          height={600}
-          className="w-full h-auto rounded-xl shadow-lg object-cover"
+          width={600}
+          height={500}
+          className="w-full h-auto shadow-lg object-cover"
         />
       </motion.div>
 
