@@ -162,7 +162,7 @@ export default function RootLayout({
           </div>
 
           <div className="text-center text-sm border-t border-gray-700 py-4">
-            © {new Date().getFullYear()} © 2025 Twilza. All rights reserved
+            © {new Date().getFullYear()} Twilza. All rights reserved
           </div>
         </footer>
       </body>
